@@ -18,4 +18,10 @@ The probability that any system fails is directly related to the DoF. For instan
 
 SONs aim to mitigate the consequences of DoF within HetNets and improve the scalability of the whole system, by reducing the lifecycle cost (O/CAPEX) and by dynamically optimizing the radio network performance during operation (e.g. improved user experience). Figure 2.3 illustrates the impact of employing SON functionalities in the different stages of a typical wireless operator’s workflow.
 
-https://drive.google.com/file/d/1ooeiQTK_B9fgMtdkXWNJqdDgp0HyR_AF/view?usp=sharing
+![S. Yang, D. Frangopol, and L. Neves, “Service life prediction of structural systems
+using lifetime functions with emphasis on bridges,”
+Reliability Engineering &
+System Safety
+, vol. 86, no. 1, pp. 39–51, 2004.](https://drive.google.com/uc?export=view&id=1ooeiQTK_B9fgMtdkXWNJqdDgp0HyR_AF)
+
+[1] _S. Yang, D. Frangopol, and L. Neves, “Service life prediction of structural systems using lifetime functions with emphasis on bridges,” Reliability Engineering & System Safety , vol. 86, no. 1, pp. 39–51, 2004._
