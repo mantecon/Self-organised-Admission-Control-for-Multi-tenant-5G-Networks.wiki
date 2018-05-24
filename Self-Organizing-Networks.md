@@ -30,7 +30,7 @@ for self-optimization of coverage in LTE networks,”
 Bell Labs Technical Journal
 ,
 vol. 15, no. 3, pp. 153 – 175, 2010. DOI: 10.1002/bltj.20463.](https://drive.google.com/uc?export=view&id=1-8S9CVOw6gY968p0GlBorEYfvH4qt-8I)
-                     Figure 2.2 _Impact of SON functions on a typical wireless operator’s workflow_ [2]
+                                            Figure 2.2 _Impact of SON functions on a typical wireless operator’s workflow_ [2]
 
 
 [1] _S. Yang, D. Frangopol, and L. Neves, “Service life prediction of structural systems using lifetime functions with emphasis on bridges,” Reliability Engineering & System Safety , vol. 86, no. 1, pp. 39–51, 2004._
