@@ -32,6 +32,14 @@ Bell Labs Technical Journal
 vol. 15, no. 3, pp. 153 – 175, 2010. DOI: 10.1002/bltj.20463.](https://drive.google.com/uc?export=view&id=1-8S9CVOw6gY968p0GlBorEYfvH4qt-8I)                                                                                
                                             Figure 2.2 _Impact of SON functions on a typical wireless operator’s workflow_ [2]
 
+Besides the above described answers to the main questions "what are SONs?" and "why are they needed?", it is worth to mention three important elements of SONs:
+
+* Elements of autonomous. As the number of base stations (e.g. home-evolved NodeBs or femtocells) will be at least quadruplicated by the time 5G is implemented, there rises a need to configure and manage them with the least
+possible human interaction, hence further reducing both capital and operational expenditure costs, from a network operator point of view.
+* Elements of intelligence/cognition. A system is intelligent, if it is able to operate under conditions it was not originally designed for. A threshold based system is not well suited for the upcoming 5G networks since there is
+no intelligence in that, it is just deterministic. Hence, SONs are required to adapt, learn and build intelligence on prior observation.
+* Elements of optimality. Despite large DoF, SON has to be (close to) optimal. For instance, SON could have an outstanding RF physical layer technology which underperform due to poor resource management, thus moving its perfor-
+mance to an undesired (sub-optimal) region.
 
 [1] _S. Yang, D. Frangopol, and L. Neves, “Service life prediction of structural systems using lifetime functions with emphasis on bridges,” Reliability Engineering & System Safety , vol. 86, no. 1, pp. 39–51, 2004._
 
