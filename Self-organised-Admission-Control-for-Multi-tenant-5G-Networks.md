@@ -8,7 +8,7 @@ For further details, visit the project's page [here](https://upcommons.upc.edu/h
 
 · [Introduction](https://github.com/mantecon/Self-organised-Admission-Control-for-Multi-tenant-5G-Networks/wiki/Introduction)
 
-· [Self-Organizing Networks]()
+· [Self-Organizing Networks](https://github.com/mantecon/Self-organised-Admission-Control-for-Multi-tenant-5G-Networks/wiki/Self-Organizing-Networks)
 
 · [Admission Control for Multi-tenant Radio Access Networks]()
 
