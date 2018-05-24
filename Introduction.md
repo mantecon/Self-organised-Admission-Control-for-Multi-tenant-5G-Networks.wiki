@@ -6,7 +6,8 @@ In order to cope with the unavoidable demand increase of network capacity, three
 SON with big data for enabling 5G,”
 IEEE Network
 , vol. 28, no. 6, pp. 27 – 33,
-2014. DOI: 10.1109/MNET.2014.6963801.](https://drive.google.com/uc?export=view&id=1jw4RZ2c5BANpWuc5BlFaiiaRP1W_qDnX) _Figure 1.1 Dimensions of projected capacity growth in 5G [1]_
+2014. DOI: 10.1109/MNET.2014.6963801.](https://drive.google.com/uc?export=view&id=1jw4RZ2c5BANpWuc5BlFaiiaRP1W_qDnX) _                                                                                              
+                                                       Figure 1.1 Dimensions of projected capacity growth in 5G [1]_
 
 In the emerging wireless landscape, 5G networks will be required to be fully self-organizing with end-to-end network behaviour intelligence to ensure a profitable business model. In this context, the introduction of a self-organizing network (SON) engine will enable the exploitation of artificial intelligence mechanisms for the efficient management of network resources, that will allow users to perceive seamless and limitless connectivity. Hence, SONs clearly aim to reduce OPEX, by replacing the classic manual configuration, post-deployment optimization and maintenance in cellular networks with self-configuration, self-optimization and self-healing features.
 
