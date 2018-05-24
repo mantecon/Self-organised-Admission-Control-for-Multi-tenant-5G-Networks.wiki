@@ -29,7 +29,7 @@ SONs aim to mitigate the consequences of DoF within HetNets and improve the scal
 for self-optimization of coverage in LTE networks,”
 Bell Labs Technical Journal
 ,
-vol. 15, no. 3, pp. 153 – 175, 2010. DOI: 10.1002/bltj.20463.](https://drive.google.com/uc?export=view&id=1-8S9CVOw6gY968p0GlBorEYfvH4qt-8I)
+vol. 15, no. 3, pp. 153 – 175, 2010. DOI: 10.1002/bltj.20463.](https://drive.google.com/uc?export=view&id=1-8S9CVOw6gY968p0GlBorEYfvH4qt-8I)                                                                                
                                             Figure 2.2 _Impact of SON functions on a typical wireless operator’s workflow_ [2]
 
 
