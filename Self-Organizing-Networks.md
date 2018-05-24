@@ -46,6 +46,9 @@ where are the decisions taken?
 
 There are four identified levels of SON execution (i.e. architectures), which are shown in Figure 2.3 and briefly described next:
 
+
+____________________________________
+
 [1] _S. Yang, D. Frangopol, and L. Neves, “Service life prediction of structural systems using lifetime functions with emphasis on bridges,” Reliability Engineering & System Safety , vol. 86, no. 1, pp. 39–51, 2004._
 
 [2] _R. Razavi, S. Klein, and H. Claussen, “A Fuzzy reinforcement learning approach for self-optimization of coverage in LTE networks,” Bell Labs Technical Journal, vol. 15, no. 3, pp. 153 – 175, 2010. DOI: 10.1002/bltj.20463._
