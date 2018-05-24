@@ -17,3 +17,5 @@ HetNets are defined as a wireless networks holding a vast variety of RATs, forma
 The probability that any system fails is directly related to the DoF. For instance, LTE has around 1500 DoF, meaning that its cumulative-time system failure probability Pr would be close to 1 since the network deployment (Figure 2.2), considering that its DoF are highly dependent among themselves (i.e. series system). In other words, the system is likely to fail from the very beginning if nothing is done in order to prevent it.
 
 SONs aim to mitigate the consequences of DoF within HetNets and improve the scalability of the whole system, by reducing the lifecycle cost (O/CAPEX) and by dynamically optimizing the radio network performance during operation (e.g. improved user experience). Figure 2.3 illustrates the impact of employing SON functionalities in the different stages of a typical wireless operator’s workflow.
+
+https://drive.google.com/file/d/1ooeiQTK_B9fgMtdkXWNJqdDgp0HyR_AF/view?usp=sharing
