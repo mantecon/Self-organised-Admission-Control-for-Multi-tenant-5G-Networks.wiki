@@ -2,3 +2,5 @@ The upcoming generation of mobile communication systems, formerly known as 5th G
 
 In order to cope with the unavoidable demand increase of network capacity, three solution approaches are envisaged. As illustrated in Figure 1.1, the projected capacity growth in 5G, with respect its predecessor 4G, comes by either improving the spectral efficiency of wireless technologies (3x-5x), by allowing more spectrum allocation (5x-10x), by deploying more network nodes (40x-50x), or by harnessing together the three aforementioned approaches (a total of 600x-2500x capacity increase). It is also observed that the operational complexity of future 5G networks will scale linearly only with the network densification, since the other two capacity growth dimensions are expected to mostly affect the complexity of hardware design. Considering that 4G networks have typically 1500 parameters to be configured and optimized (later on defined as degrees of freedom), and 5G networks are expected to have around 2000, simple calculations lead to a (2000/1500 x (40x-50x)) ≈ 53x-67x increase in operational complexity.
 
+![asdf](https://drive.google.com/open?id=0B_oe1Sh4hPakU2hkRE12R0JmUkU)
+
