@@ -13,3 +13,7 @@ Some basic examples of DoF are: transmit power, carrier frequency, to which cell
 Nevertheless, it is not just an increase of DoF that can be optimized in a single RAT, but also in all the available technologies that are operating at the same time (e.g. GSM/UMTS/LTE/LTE-A). At this point, the concept of Heterogeneous Networks (HetNets) arises.
 
 HetNets are defined as a wireless networks holding a vast variety of RATs, formats of cells and many other aspects, aiming to combine them to operate in a seamless way. Hence, the DoF increase significantly with the emerging HetNets and thus, the probability that things go wrong (e.g. coverage outages, handover failures).
+
+The probability that any system fails is directly related to the DoF. For instance, LTE has around 1500 DoF, meaning that its cumulative-time system failure probability Pr would be close to 1 since the network deployment (Figure 2.2), considering that its DoF are highly dependent among themselves (i.e. series system). In other words, the system is likely to fail from the very beginning if nothing is done in order to prevent it.
+
+SONs aim to mitigate the consequences of DoF within HetNets and improve the scalability of the whole system, by reducing the lifecycle cost (O/CAPEX) and by dynamically optimizing the radio network performance during operation (e.g. improved user experience). Figure 2.3 illustrates the impact of employing SON functionalities in the different stages of a typical wireless operator’s workflow.
