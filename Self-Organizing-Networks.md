@@ -23,6 +23,6 @@ using lifetime functions with emphasis on bridges,”
 Reliability Engineering &
 System Safety
 , vol. 86, no. 1, pp. 39–51, 2004.](https://drive.google.com/uc?export=view&id=1ooeiQTK_B9fgMtdkXWNJqdDgp0HyR_AF)                      
-                                          Figure 2.1 Cumulative system failure probability as a function of time [1]
+                                          Figure 2.1 _Cumulative system failure probability as a function of time [1]_
 
 [1] _S. Yang, D. Frangopol, and L. Neves, “Service life prediction of structural systems using lifetime functions with emphasis on bridges,” Reliability Engineering & System Safety , vol. 86, no. 1, pp. 39–51, 2004._
