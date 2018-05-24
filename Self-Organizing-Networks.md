@@ -25,4 +25,13 @@ System Safety
 
 SONs aim to mitigate the consequences of DoF within HetNets and improve the scalability of the whole system, by reducing the lifecycle cost (O/CAPEX) and by dynamically optimizing the radio network performance during operation (e.g. improved user experience). Figure 2.2 illustrates the impact of employing SON functionalities in the different stages of a typical wireless operator’s workflow.
 
+![R. Razavi, S. Klein, and H. Claussen, “A Fuzzy reinforcement learning approach
+for self-optimization of coverage in LTE networks,”
+Bell Labs Technical Journal
+,
+vol. 15, no. 3, pp. 153 – 175, 2010. DOI: 10.1002/bltj.20463.](https://drive.google.com/uc?export=view&id=1-8S9CVOw6gY968p0GlBorEYfvH4qt-8I)
+
+
 [1] _S. Yang, D. Frangopol, and L. Neves, “Service life prediction of structural systems using lifetime functions with emphasis on bridges,” Reliability Engineering & System Safety , vol. 86, no. 1, pp. 39–51, 2004._
+
+[2] _R. Razavi, S. Klein, and H. Claussen, “A Fuzzy reinforcement learning approach for self-optimization of coverage in LTE networks,” Bell Labs Technical Journal, vol. 15, no. 3, pp. 153 – 175, 2010. DOI: 10.1002/bltj.20463._
