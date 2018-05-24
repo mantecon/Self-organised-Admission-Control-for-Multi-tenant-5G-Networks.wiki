@@ -4,6 +4,11 @@ In order to cope with the unavoidable demand increase of network capacity, three
 
 ![asdf](https://drive.google.com/uc?export=view&id=1jw4RZ2c5BANpWuc5BlFaiiaRP1W_qDnX)
 
+img[src$="centerme"] {
+  display:block;
+  margin: 0 auto;
+}
+
 
 
 
