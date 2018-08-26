@@ -3,6 +3,10 @@ One of the target goals to be addressed by future 5G architectures is the reduct
 ![3GPP TS 23.251 v13.1.0, “Network Sharing; Architecture amd functional description (Release 13),” 2015.](https://drive.google.com/uc?export=view&id=12Ppy6zuwSia6SCLD_8lXtWyEbH2Oshlu)                                                            
                                                                         _Figure 3.1: (a) Multi-Operator Core Network and (b) Gateway Core Network_ [1]
 
+In order to provide network sharing functionalities in the well known legacy network infrastructures, two main architectures have been already proposed by the 3rd Generation Partnership Project (3GPP). As illustrated in Figure 3.1, the Multi-Operator Core Network (MOCN) aims to directly connect a shared RAN to each of the multiple operator core networks, whereas the Gateway Core Network (GWCN) considers a shared core network instead. Note that the GWCN approach has its costs reduced compared with MOCN, but it has less flexibility and, therefore, it may reduce the level of differentiation amongst operators.
+
+Admission Control, from now onwards denoted as AC, is in charge of either accepting or blocking new service requests. The split of radio resources among tenants at AC level seamlessly controls the acceptance of new bearers of each tenant, rather than scheduling the physical radio resources to packet flows on a per-tenant basis, so it does not require modifications at the lower layers of the protocol stack.
+
 ______________________________________
 
 [1] _3GPP TS 23.251 v13.1.0, “Network Sharing; Architecture amd functional de-
