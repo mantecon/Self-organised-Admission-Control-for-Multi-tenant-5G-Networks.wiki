@@ -2,3 +2,8 @@ One of the target goals to be addressed by future 5G architectures is the reduct
 
 ![3GPP TS 23.251 v13.1.0, “Network Sharing; Architecture amd functional description (Release 13),” 2015.](https://drive.google.com/uc?export=view&id=12Ppy6zuwSia6SCLD_8lXtWyEbH2Oshlu)                                                            
                                                                         _Figure 3.1: (a) Multi-Operator Core Network and (b) Gateway Core Network_ [1]
+
+______________________________________
+
+[1] _3GPP TS 23.251 v13.1.0, “Network Sharing; Architecture amd functional de-
+scription (Release 13),” 2015._
