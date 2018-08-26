@@ -56,6 +56,15 @@ load balancing: if a distributed eNB is heavily loaded, it can request to its ne
 <img src="https://drive.google.com/uc?export=view&id=1_aepRHan-I8KPzFZNvw2j3CAPawFF1-1" alt="Figure 2.3 The four levels of SON execution [3]">
 </p>
 
+.center[
+
+![My image](https://drive.google.com/uc?export=view&id=1_aepRHan-I8KPzFZNvw2j3CAPawFF1-1)
+
+.caption[
+Figure 2.3 The four levels of SON execution [3]
+]
+
+]
 
 
 ____________________________________
