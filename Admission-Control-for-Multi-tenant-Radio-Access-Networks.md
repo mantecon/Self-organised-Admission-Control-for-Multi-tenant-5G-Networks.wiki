@@ -7,6 +7,14 @@ In order to provide network sharing functionalities in the well known legacy net
 
 Admission Control, from now onwards denoted as AC, is in charge of either accepting or blocking new service requests. The split of radio resources among tenants at AC level seamlessly controls the acceptance of new bearers of each tenant, rather than scheduling the physical radio resources to packet flows on a per-tenant basis, so it does not require modifications at the lower layers of the protocol stack.
 
+### Multi-tenant Admission Control
+
+Considering a multi-tenant RAN, where an infrastructure provider deploys its own network which is shared by multiple tenants, the sharing model and its technical and operational aspects will be detailed through Service Level Agreements (SLAs) between the infrastructure provider and each tenant.
+
+The aforementioned RAN provides data transfer services for the exchange of information between the User Equipment (UE) and the mobile core network, namely known as Radio Access Bearers (RABs) in UMTS or Evolved-RAB (E-RAB) in LTE. Moreover, an End-to-End data service may have a certain QoS attributes (e.g. transfer delay, maximum bit rate or guaranteed bit rate).
+
+The AC function for multi-tenant RAN, which is executed at each involved cell, decides whether the establishment request of a new RAB is accepted or rejected. This decision should be made by considering three main factors: the overall resource utilisation in the cell, the QoS requirements of already active RABs and the requirements of a new RAB request.
+
 ______________________________________
 
 [1] _3GPP TS 23.251 v13.1.0, “Network Sharing; Architecture amd functional de-
