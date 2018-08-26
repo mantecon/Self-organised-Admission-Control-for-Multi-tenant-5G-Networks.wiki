@@ -24,3 +24,7 @@ The overall proposed learning scheme is illustrated below (Figure 4.2).
 Finally, once the input/output dataset has been trained through the aforementioned scheme, knowledge of ∆C(s,n) is available to precisely (>99%) exploit unlearned input data. A few representations of ∆C(s,n) as a function of different offered loads are shown in Figure 4.3.
 
 The next step would be to retrieve the optimal value of ∆C(s,n) given a certain traffic load conditions in each optimization iteration of the unsupervised learning scheme, leaving a particular ∆C(s,n) to be self-optimized, just for the sake of simplicity.
+
+![∆C(s,n) as a function of T1 offered load (Mb/s) in both cells](https://drive.google.com/uc?export=view&id=1rvLD0-sAyMY0PDRy115tAHrwZc0PqtSG)                                                            
+                                                                        _Figure 4.3: ∆C(s,n) as a function of T1 offered load (Mb/s) in both cells_
+
