@@ -15,6 +15,10 @@ The aforementioned RAN provides data transfer services for the exchange of infor
 
 The AC function for multi-tenant RAN, which is executed at each involved cell, decides whether the establishment request of a new RAB is accepted or rejected. This decision should be made by considering three main factors: the overall resource utilisation in the cell, the QoS requirements of already active RABs and the requirements of a new RAB request.
 
+The proposed multi-tenant AC algorithm, which will be detailed in the next section, is formulated based on the following main statements:
+* As specified in the SLA terms, the capacity assigned to the tenant that request the RAB set-up has to be considered in the admission/rejection decision.
+* The admission/rejection decision has to take into account the actual Resource Block (RB) utilisation as well. RBs determine the number of required radio resources at the physical layer and, due to the stochastic behaviour of the radio channel, they can only be statistically estimated. Therefore, in order to decide whether the capacity at the physical layer is enough to support the bit rate requirements of the new RAB, RB utilisation has to be considered.
+
 ______________________________________
 
 [1] _3GPP TS 23.251 v13.1.0, “Network Sharing; Architecture amd functional de-
