@@ -66,6 +66,19 @@ Each architecture approach has its own advantages and drawbacks. SON features ru
 hand, moving towards centralized architectures, Mobile Network Operators (MNOs) are able to collect a vast amount of information about the state of their networks, meaning that they are able to take better decisions.
 
 ### Self-X Functions
+
+To end up this chapter, a small introduction about the current Self-X functions, also known as 3GPP SON features, is shortly presented.
+
+The already well known purpose of SONs is to seamlessly integrate network planning, configuration and optimization into a single automated process, requiring minimal manual intervention in the lifecycle of the network. Hence, the introduction of SON features (Figure 2.4) will allow mobile operators to reduce their operating costs while
+minimizing human errors. More specifically, there are three main Self-X functions proposed by the 3GPP:
+
+* Self-Configuration. Automation of the processes involving newly deployed cells, such as their configuration and authentication, besides the adjustment of their parameters (e.g.  transmission power, inter-cell interference), in a
+plug and play fashion. Moreover, preceding the aforementioned procedure, a Self-Planning stage (e.g. ascertaining cell locations) is usually considered within the Self-Configuration feature as well.
+
+* Self-Optimization. Ability of the network to keep improving its performance in terms of coverage, capacity and service quality, by iteratively optimizing the different network settings, taking into account the radio characteristics, traffic dynamics and user demands, among other aspects. Many Self-Optimization use cases are envisaged for future mobile networks, such as the ones proposed by the 3GPP, which are mainly focused on aspects concerning load balancing, power adaptation, neighbourhood maintenance and mobility management, or the ones discussed in SOCRATES/NGMN projects, in which QoS optimization (e.g. admission control, congestion control) is the principal research topic.
+
+* Self-Healing. Set of processes designed to allow seamless maintenance and enable network to recover from failures in an autonomous fashion. In fact, autonomous re-configuration is considered as an important feature of Self-Healing
+in HetNets. By studying the behaviour of users and observing the changes of network conditions, HetNets will require from real-time re-configurations without termination of mobile services.
 ____________________________________
 
 [1] _S. Yang, D. Frangopol, and L. Neves, “Service life prediction of structural systems using lifetime functions with emphasis on bridges,” Reliability Engineering & System Safety , vol. 86, no. 1, pp. 39–51, 2004._
