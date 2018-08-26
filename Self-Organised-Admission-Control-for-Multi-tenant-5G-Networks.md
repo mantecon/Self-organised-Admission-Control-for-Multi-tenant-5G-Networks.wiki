@@ -28,3 +28,4 @@ The next step would be to retrieve the optimal value of ∆C(s,n) given a certai
 ![∆C(s,n) as a function of T1 offered load (Mb/s) in both cells](https://drive.google.com/uc?export=view&id=1rvLD0-sAyMY0PDRy115tAHrwZc0PqtSG)                                                            
                                                                         _Figure 4.3: ∆C(s,n) as a function of T1 offered load (Mb/s) in both cells_
 
+### Unsupervised learning (Fuzzy Q-learning)
