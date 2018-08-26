@@ -6,7 +6,7 @@ One of the target goals to be addressed by future 5G architectures is the reduct
 
 In order to provide network sharing functionalities in the well known legacy network infrastructures, two main architectures have been already proposed by the 3rd Generation Partnership Project (3GPP). As illustrated in Figure 3.1, the Multi-Operator Core Network (MOCN) aims to directly connect a shared RAN to each of the multiple operator core networks, whereas the Gateway Core Network (GWCN) considers a shared core network instead. Note that the GWCN approach has its costs reduced compared with MOCN, but it has less flexibility and, therefore, it may reduce the level of differentiation amongst operators.
 
-Admission Control, from now onwards denoted as AC, is in charge of either accepting or blocking new service requests. The split of radio resources among tenants at AC level seamlessly controls the acceptance of new bearers of each tenant, rather than scheduling the physical radio resources to packet flows on a per-tenant basis, so it does not require modifications at the lower layers of the protocol stack.
+Admission Control, from now onwards denoted as AC, is in charge of either accepting or blocking new service requests. The split of radio resources among tenants at AC level seamlessly controls the acceptance of new bearers of each tenant, rather than scheduling the physical radio resources to packet flows on a per-tenant basis, so it does not require modifications at the lower layers of the protocol stack [2].
 
 ### Multi-tenant Admission Control
 
@@ -20,8 +20,10 @@ The proposed multi-tenant AC algorithm is formulated based on the following main
 * As specified in the SLA terms, the capacity assigned to the tenant that request the RAB set-up has to be considered in the admission/rejection decision.
 * The admission/rejection decision has to take into account the actual Resource Block (RB) utilisation as well. RBs determine the number of required radio resources at the physical layer and, due to the stochastic behaviour of the radio channel, they can only be statistically estimated. Therefore, in order to decide whether the capacity at the physical layer is enough to support the bit rate requirements of the new RAB, RB utilisation has to be considered.
 
-For more in-depth analysis of the chosen algorithmic solution and its performance evaluation, please refer to the full document which can be found [here](https://upcommons.upc.edu/handle/2117/114740?locale-attribute=en)!. 
+For more in-depth analysis of the chosen algorithmic solution and its performance evaluation, please refer to the full document which can be found [here](https://upcommons.upc.edu/handle/2117/114740?locale-attribute=en). 
 
 ______________________________________
 
 [1] _3GPP TS 23.251 v13.1.0, “Network Sharing; Architecture amd functional description (Release 13),” 2015._
+[2] _J. Pérez-Romero, O. Sallent, R. Ferrús, and R. Agustí, “Admission control for multi-tenant Radio Access Networks,” IEEE International Conference on Communications Workshops (ICC Workshops), 2017.   DOI:
+10.1109/ICCW.2017.7962801._
