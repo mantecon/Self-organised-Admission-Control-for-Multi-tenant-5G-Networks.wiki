@@ -20,3 +20,7 @@ The overall proposed learning scheme is illustrated below (Figure 4.2).
 
 ![Supervised learning scheme aimed to exploit ∆C(s,n) knowledge](https://drive.google.com/uc?export=view&id=1jkMCd69TjGvO_qGCQHqt80t_o11-mhXW)                                                            
                                                                         _Figure 4.2: Supervised learning scheme aimed to exploit ∆C(s,n) knowledge_
+
+Finally, once the input/output dataset has been trained through the aforementioned scheme, knowledge of ∆C(s,n) is available to precisely (>99%) exploit unlearned input data. A few representations of ∆C(s,n) as a function of different offered loads are shown in Figure 4.3.
+
+The next step would be to retrieve the optimal value of ∆C(s,n) given a certain traffic load conditions in each optimization iteration of the unsupervised learning scheme, leaving a particular ∆C(s,n) to be self-optimized, just for the sake of simplicity.
