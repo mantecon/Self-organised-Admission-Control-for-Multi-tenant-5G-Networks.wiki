@@ -46,7 +46,11 @@ where are the decisions taken?
 
 There are four identified levels of SON execution (i.e. architectures), which are shown in Figure 2.3 and briefly described next:
 
-
+* Localised. Autonomous SON execution based on purely local information at (Home)eNodeB and the User Equipments (UEs) associated with that (H)eNB. An example of a SON feature running through a localised architecture could be the following one: an UE reports to its eNB through the link quality indicator that it has a very weak field strength. The associated eNB would take the local decision of downgrading the modulation index, meaning that there is no need in involving a central entity placed hundred of kilometres away.
+* Distributed. Autonomous SON execution based on information exchanged with neighbouring (H)eNB (e.g.  via X2 interface).  A particular example to justify the use of a distributed architecture would be the SON feature of
+load balancing: if a distributed eNB is heavily loaded, it can request to its neighbours their situation in terms of traffic load. If the request is favourable, the affected eNB could handover some users to the requested cells.
+*Centralized. Decision taking based on fairly complete system information. An optimal SON algorithms are required in order to manage large amounts of collected information and extract meaningful conclusions about the state of the network.
+* Hybrid. Any mixture of the above mentioned levels of SON execution. It is usually the best fitted approach for many applications, as it handles well the trade-off amongst the aforementioned architectures.
 ____________________________________
 
 [1] _S. Yang, D. Frangopol, and L. Neves, “Service life prediction of structural systems using lifetime functions with emphasis on bridges,” Reliability Engineering & System Safety , vol. 86, no. 1, pp. 39–51, 2004._
