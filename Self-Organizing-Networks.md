@@ -58,7 +58,8 @@ IEEE ComSoc Distinguished Lectureship Tour Texas/Arizona USA
 , 2012.](https://drive.google.com/uc?export=view&id=1_aepRHan-I8KPzFZNvw2j3CAPawFF1-1)                                                                                                         
                                                                     Figure 2.3 _The four levels of SON execution_ [3]
 
-
+Each architecture approach has its own advantages and drawbacks. SON features running towards localised architectures are much quicker in terms of execution, since there is no need to feed the information to central entities.  Furthermore, both distributed and localised approaches are less prone to the single point of failure. On the other
+hand, moving towards centralized architectures, Mobile Network Operators (MNOs) are able to collect a vast amount of information about the state of their networks, meaning that they are able to take better decisions.
 ____________________________________
 
 [1] _S. Yang, D. Frangopol, and L. Neves, “Service life prediction of structural systems using lifetime functions with emphasis on bridges,” Reliability Engineering & System Safety , vol. 86, no. 1, pp. 39–51, 2004._
