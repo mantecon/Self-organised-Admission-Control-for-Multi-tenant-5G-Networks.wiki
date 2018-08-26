@@ -1,1 +1,5 @@
-as
+In this chapter, a few AI techniques will be proposed in order to develop a self-organised AC for multi-tenant 5G networks. More specifically, the main objective is focused in self-learning the optimal value of the term ∆C(s,n), which was previously defined. The proposed methods correspond to the well known AI discipline of ML, in which two main learning algorithms arise:
+
+* Supervised learning: primarily used when both input and output variables of a system are known, so that a mapping function can be learned (Y=f(x)). The main goal, however, is to approximate that mapping function in a way that output variables can be accurately predicted whenever new input data (i.e. unlearned data) is available.
+
+* Unsupervised learning: unlike supervised learning, unsupervised learning lacks of any mapping function, since output data is either unknown or hard to obtain. Therefore, unsupervised algorithms are designed to discover the optimal structure or relationships between different input/outputs.
