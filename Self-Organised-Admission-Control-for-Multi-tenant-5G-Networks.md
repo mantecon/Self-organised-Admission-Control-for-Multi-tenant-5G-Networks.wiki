@@ -13,5 +13,10 @@ For the scope of this work, an Adaptive Neuro-Fuzzy Inference System (ANFIS) is 
 could be found, considering the trade-off between training error and training time.
 
 
-![1](https://drive.google.com/uc?export=view&id=12fldon7BnN2Gs_PVaDQz5gFwN7R06tDR)                                                            
+![Subtractive clustering technique (Cluster’s radius of influence = 0.65)](https://drive.google.com/uc?export=view&id=12fldon7BnN2Gs_PVaDQz5gFwN7R06tDR)                                                            
                                                                         _Figure 4.1: Subtractive clustering technique (Cluster’s radius of influence = 0.65)_
+
+The overall proposed learning scheme is illustrated below (Figure 4.2).
+
+![Supervised learning scheme aimed to exploit ∆C(s,n) knowledge](https://drive.google.com/uc?export=view&id=1jkMCd69TjGvO_qGCQHqt80t_o11-mhXW)                                                            
+                                                                        _Figure 4.2: Supervised learning scheme aimed to exploit ∆C(s,n) knowledge_
