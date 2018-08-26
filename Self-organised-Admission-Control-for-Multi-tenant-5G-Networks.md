@@ -12,4 +12,4 @@ For further details, visit the project's page [here](https://upcommons.upc.edu/h
 
 · [Admission Control for Multi-tenant Radio Access Networks](https://github.com/mantecon/Self-organised-Admission-Control-for-Multi-tenant-5G-Networks/wiki/Admission-Control-for-Multi-tenant-Radio-Access-Networks)
 
-· [Machine Learning Algorithms]()
+· [Self-Organised Admission Control for Multi-tenant 5G Networks]()
