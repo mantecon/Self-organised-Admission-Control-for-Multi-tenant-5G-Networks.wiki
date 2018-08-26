@@ -3,3 +3,11 @@ In this chapter, a few AI techniques will be proposed in order to develop a self
 * Supervised learning: primarily used when both input and output variables of a system are known, so that a mapping function can be learned (Y=f(x)). The main goal, however, is to approximate that mapping function in a way that output variables can be accurately predicted whenever new input data (i.e. unlearned data) is available.
 
 * Unsupervised learning: unlike supervised learning, unsupervised learning lacks of any mapping function, since output data is either unknown or hard to obtain. Therefore, unsupervised algorithms are designed to discover the optimal structure or relationships between different input/outputs.
+
+### Supervised learning
+
+The implementation of a supervised learning method for exploiting the knowledge of ∆C(s,n) has two main objectives. First of all, the knowledge itself allows the identification of the limits of ∆C(s,n) and its overall behaviour amongst different traffic load situations. This leads to the second goal, which aims to facilitate the implementation of the unsupervised learning AC method. Since there are 4 variables to self-optimize (i.e. ∆C(1,1), ∆C(1,2), ∆C(2,1) and ∆C(2,2)), and the time to converge to the optimal solution could be excessively high, supervised learning will
+be applied in some ∆C(s,n) variables for simplicity’s sake, and the left ones will be selected to be optimized.
+
+For the scope of this work, an Adaptive Neuro-Fuzzy Inference System (ANFIS) is proposed as a supervised learning technique.  ANFIS is a kind of ANN that incorporates a Takagi-Sugeno fuzzy inference engine, which only produces a single output after the defuzzification stage (i.e. one of the ∆C(s,n)). On the other hand, 4 inputs are considered, corresponding to the offered loads of each tenant in each cell, taken directly from the environment/network simulator. Moreover, the fuzzy inference system (FIS) can incorporate two data clustering types: grid partition and subtractive clustering. The latest is considered, in which each input has as many membership functions as the number of clusters identified. As an example, 10 clusters are identified in Figure 4.1, although even more or less number of clusters
+could be found, considering the trade-off between training error and training time.
