@@ -11,3 +11,7 @@ be applied in some ∆C(s,n) variables for simplicity’s sake, and the left one
 
 For the scope of this work, an Adaptive Neuro-Fuzzy Inference System (ANFIS) is proposed as a supervised learning technique.  ANFIS is a kind of ANN that incorporates a Takagi-Sugeno fuzzy inference engine, which only produces a single output after the defuzzification stage (i.e. one of the ∆C(s,n)). On the other hand, 4 inputs are considered, corresponding to the offered loads of each tenant in each cell, taken directly from the environment/network simulator. Moreover, the fuzzy inference system (FIS) can incorporate two data clustering types: grid partition and subtractive clustering. The latest is considered, in which each input has as many membership functions as the number of clusters identified. As an example, 10 clusters are identified in Figure 4.1, although even more or less number of clusters
 could be found, considering the trade-off between training error and training time.
+
+
+![1](https://drive.google.com/uc?export=view&id=12fldon7BnN2Gs_PVaDQz5gFwN7R06tDR)                                                            
+                                                                        _Figure 4.1: Subtractive clustering technique (Cluster’s radius of influence = 0.65)_
