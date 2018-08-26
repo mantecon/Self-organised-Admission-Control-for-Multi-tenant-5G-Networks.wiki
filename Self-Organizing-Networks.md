@@ -56,6 +56,7 @@ load balancing: if a distributed eNB is heavily loaded, it can request to its ne
 ![M. Dohler, “5G Ultra-High Capacity Network Design With Rates 10x LTE-A,”
 IEEE ComSoc Distinguished Lectureship Tour Texas/Arizona USA
 , 2012.](https://drive.google.com/uc?export=view&id=1_aepRHan-I8KPzFZNvw2j3CAPawFF1-1)
+
 Figure 2.3 _The four levels of SON execution_ [2]
 
 
