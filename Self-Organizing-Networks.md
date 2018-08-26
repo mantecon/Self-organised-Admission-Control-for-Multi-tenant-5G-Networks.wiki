@@ -53,8 +53,7 @@ load balancing: if a distributed eNB is heavily loaded, it can request to its ne
 * Hybrid. Any mixture of the above mentioned levels of SON execution. It is usually the best fitted approach for many applications, as it handles well the trade-off amongst the aforementioned architectures.
 
 <p align="center"> 
-<img src="https://drive.google.com/uc?export=view&id=1_aepRHan-I8KPzFZNvw2j3CAPawFF1-1">
-Figure 2.3 _The four levels of SON execution_ [3]
+<img src="https://drive.google.com/uc?export=view&id=1_aepRHan-I8KPzFZNvw2j3CAPawFF1-1" alt="Figure 2.3 The four levels of SON execution [3]">
 </p>
 
 
