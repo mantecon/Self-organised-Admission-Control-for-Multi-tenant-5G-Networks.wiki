@@ -20,9 +20,8 @@ The proposed multi-tenant AC algorithm is formulated based on the following main
 * As specified in the SLA terms, the capacity assigned to the tenant that request the RAB set-up has to be considered in the admission/rejection decision.
 * The admission/rejection decision has to take into account the actual Resource Block (RB) utilisation as well. RBs determine the number of required radio resources at the physical layer and, due to the stochastic behaviour of the radio channel, they can only be statistically estimated. Therefore, in order to decide whether the capacity at the physical layer is enough to support the bit rate requirements of the new RAB, RB utilisation has to be considered.
 
-For more in-depth analysis of the chosen algorithmic solution and its performance evaluation, please refer to the full document which can be found here. 
+For more in-depth analysis of the chosen algorithmic solution and its performance evaluation, please refer to the full document which can be found [here](https://upcommons.upc.edu/handle/2117/114740?locale-attribute=en)!. 
 
 ______________________________________
 
-[1] _3GPP TS 23.251 v13.1.0, “Network Sharing; Architecture amd functional de-
-scription (Release 13),” 2015._
+[1] _3GPP TS 23.251 v13.1.0, “Network Sharing; Architecture amd functional description (Release 13),” 2015._
