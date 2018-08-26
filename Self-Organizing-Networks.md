@@ -78,12 +78,15 @@ plug and play fashion. Moreover, preceding the aforementioned procedure, a Self-
 
 * Self-Healing. Set of processes designed to allow seamless maintenance and enable network to recover from failures in an autonomous fashion. In fact, autonomous re-configuration is considered as an important feature of Self-Healing
 in HetNets. By studying the behaviour of users and observing the changes of network conditions, HetNets will require from real-time re-configurations without termination of mobile services.
+
+![X. Wang, X. Li, and V. Lueng, “Artificial Intelligence-Based Techniques for Emerging Heterogeneous Network:  State of the Arts, Opportunities, and Challenges,” IEEE Access , vol. 3, pp. 1379 – 1391, 2015. DOI: 10.1109/ACCESS.2015.2467174.](https://drive.google.com/uc?export=view&id=1hiqpI6JtvVmw0LSGR-RUtfRVGGhjAqWj)    
+                                                                               Figure 2.4 _Self-X Functions for HetNets_ [4]                                           
 ____________________________________
 
 [1] _S. Yang, D. Frangopol, and L. Neves, “Service life prediction of structural systems using lifetime functions with emphasis on bridges,” Reliability Engineering & System Safety , vol. 86, no. 1, pp. 39–51, 2004._
 
 [2] _R. Razavi, S. Klein, and H. Claussen, “A Fuzzy reinforcement learning approach for self-optimization of coverage in LTE networks,” Bell Labs Technical Journal, vol. 15, no. 3, pp. 153 – 175, 2010. DOI: 10.1002/bltj.20463._
 
-[3] _M. Dohler, “5G Ultra-High Capacity Network Design With Rates 10x LTE-A,”
-IEEE ComSoc Distinguished Lectureship Tour Texas/Arizona USA
-, 2012._
+[3] _M. Dohler, “5G Ultra-High Capacity Network Design With Rates 10x LTE-A,” IEEE ComSoc Distinguished Lectureship Tour Texas/Arizona USA, 2012._
+
+[4] _X. Wang, X. Li, and V. Lueng, “Artificial Intelligence-Based Techniques for Emerging Heterogeneous Network:  State of the Arts, Opportunities, and Challenges,” IEEE Access , vol. 3, pp. 1379 – 1391, 2015. DOI: 10.1109/ACCESS.2015.2467174._
