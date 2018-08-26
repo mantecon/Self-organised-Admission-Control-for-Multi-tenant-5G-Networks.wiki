@@ -25,5 +25,6 @@ For more in-depth analysis of the chosen algorithmic solution and its performanc
 ______________________________________
 
 [1] _3GPP TS 23.251 v13.1.0, “Network Sharing; Architecture amd functional description (Release 13),” 2015._
+
 [2] _J. Pérez-Romero, O. Sallent, R. Ferrús, and R. Agustí, “Admission control for multi-tenant Radio Access Networks,” IEEE International Conference on Communications Workshops (ICC Workshops), 2017.   DOI:
 10.1109/ICCW.2017.7962801._
