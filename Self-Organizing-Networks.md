@@ -1,5 +1,4 @@
-## Heading
-
+### Definition
 
 Self-Organizing Networks are defined as a set of use cases covering all aspects of network operation, from network planning to maintenance activities. SONs will lead network intelligence and network management features in order to seamlessly automate the configuration and optimization of wireless networks.
 
@@ -35,6 +34,8 @@ Bell Labs Technical Journal
 vol. 15, no. 3, pp. 153 – 175, 2010. DOI: 10.1002/bltj.20463.](https://drive.google.com/uc?export=view&id=1-8S9CVOw6gY968p0GlBorEYfvH4qt-8I)                                                                                
                                             Figure 2.2 _Impact of SON functions on a typical wireless operator’s workflow_ [2]
 
+### Architectures
+
 Besides the above described answers to the main questions "what are SONs?" and "why are they needed?", it is worth to mention three important elements of SONs:
 
 * Elements of autonomous. As the number of base stations (e.g. home-evolved NodeBs or femtocells) will be at least quadruplicated by the time 5G is implemented, there rises a need to configure and manage them with the least
@@ -63,6 +64,8 @@ IEEE ComSoc Distinguished Lectureship Tour Texas/Arizona USA
 
 Each architecture approach has its own advantages and drawbacks. SON features running towards localised architectures are much quicker in terms of execution, since there is no need to feed the information to central entities.  Furthermore, both distributed and localised approaches are less prone to the single point of failure. On the other
 hand, moving towards centralized architectures, Mobile Network Operators (MNOs) are able to collect a vast amount of information about the state of their networks, meaning that they are able to take better decisions.
+
+### Self-X Functions
 ____________________________________
 
 [1] _S. Yang, D. Frangopol, and L. Neves, “Service life prediction of structural systems using lifetime functions with emphasis on bridges,” Reliability Engineering & System Safety , vol. 86, no. 1, pp. 39–51, 2004._
