@@ -51,7 +51,9 @@ There are four identified levels of SON execution (i.e. architectures), which ar
 load balancing: if a distributed eNB is heavily loaded, it can request to its neighbours their situation in terms of traffic load. If the request is favourable, the affected eNB could handover some users to the requested cells.
 *Centralized. Decision taking based on fairly complete system information. An optimal SON algorithms are required in order to manage large amounts of collected information and extract meaningful conclusions about the state of the network.
 * Hybrid. Any mixture of the above mentioned levels of SON execution. It is usually the best fitted approach for many applications, as it handles well the trade-off amongst the aforementioned architectures.
-                                   
+<p align="center"> 
+<img src="https://drive.google.com/uc?export=view&id=1_aepRHan-I8KPzFZNvw2j3CAPawFF1-1">
+</p>
 ![M. Dohler, “5G Ultra-High Capacity Network Design With Rates 10x LTE-A,”
 IEEE ComSoc Distinguished Lectureship Tour Texas/Arizona USA
 , 2012.](https://drive.google.com/uc?export=view&id=1_aepRHan-I8KPzFZNvw2j3CAPawFF1-1)
