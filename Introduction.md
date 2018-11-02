@@ -22,7 +22,7 @@ IEEE Network
 2014. DOI: 10.1109/MNET.2014.6963801.](https://drive.google.com/uc?export=view&id=13-2EqRlQ2ZWELCDba9hSVdtHukDODifi)                                                                                              
                                                        _Figure 1.2 Dimensions of projected capacity growth in 5G_ [1]
 
-<img src="https://drive.google.com/uc?export=view&id=13-2EqRlQ2ZWELCDba9hSVdtHukDODifi" width="48">
+<img src="https://drive.google.com/uc?export=view&id=13-2EqRlQ2ZWELCDba9hSVdtHukDODifi" width="480">
 
 Another important matter regarding 5G networks operation will be shifting from reactive to proactive SON. Current SON functions usually have a reactive behaviour, meaning that they are triggered when a problem has occurred. The actions of observing the environment, diagnosing the problem and executing the compensating action involve to spend a valuable operation time which is not compatible with the 5G targeted latency requirements. Therefore, the SON paradigm has to be shifted from reactive to proactive. This transformation leads to the premise of predicting the problems beforehand, by inferring network-level intelligence to take preemptive actions to resolve the issue before it occurs.
 
