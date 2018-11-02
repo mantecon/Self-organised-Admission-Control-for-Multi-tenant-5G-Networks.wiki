@@ -15,14 +15,10 @@ In the emerging wireless landscape, 5G networks will be required to be fully sel
 
 Current SONs for 4G, 3G and even 2G networks usually follow the methodology illustrated in Figure 1.2, in which spatio-temporal knowledge (obtained through e.g. OAM reports, drive tests, etc.) is fully or at least partially available. For example, the location of potential coverage holes or handover ping-pong zones are assumed to be known by the SON engine. Nevertheless, the current SON approach should not be considered in future 5G networks, as it does not provide dynamic models to predict system behaviour in a live-operation fashion in order to meet the stringent latency requirements of the upcoming mobile generation [1].
 
-![A. Imran, A. Zoha, and A. Abu-Dayya, “Challenges in 5G: how to empower
-SON with big data for enabling 5G,”
-IEEE Network
-, vol. 28, no. 6, pp. 27 – 33,
-2014. DOI: 10.1109/MNET.2014.6963801.](https://drive.google.com/uc?export=view&id=13-2EqRlQ2ZWELCDba9hSVdtHukDODifi)                                                                                              
+<img src="https://drive.google.com/uc?export=view&id=13-2EqRlQ2ZWELCDba9hSVdtHukDODifi" width="480">                                                                                           
                                                        _Figure 1.2 Dimensions of projected capacity growth in 5G_ [1]
 
-<img src="https://drive.google.com/uc?export=view&id=13-2EqRlQ2ZWELCDba9hSVdtHukDODifi" width="480">
+
 
 Another important matter regarding 5G networks operation will be shifting from reactive to proactive SON. Current SON functions usually have a reactive behaviour, meaning that they are triggered when a problem has occurred. The actions of observing the environment, diagnosing the problem and executing the compensating action involve to spend a valuable operation time which is not compatible with the 5G targeted latency requirements. Therefore, the SON paradigm has to be shifted from reactive to proactive. This transformation leads to the premise of predicting the problems beforehand, by inferring network-level intelligence to take preemptive actions to resolve the issue before it occurs.
 
