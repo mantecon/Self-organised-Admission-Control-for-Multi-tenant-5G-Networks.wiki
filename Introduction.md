@@ -16,7 +16,11 @@ In the emerging wireless landscape, 5G networks will be required to be fully sel
 Current SONs for 4G, 3G and even 2G networks usually follow the methodology illustrated in Figure 1.2, in which spatio-temporal knowledge (obtained through e.g. OAM reports, drive tests, etc.) is fully or at least partially available. For example, the location of potential coverage holes or handover ping-pong zones are assumed to be known by the SON engine. Nevertheless, the current SON approach should not be considered in future 5G networks, as it does not provide dynamic models to predict system behaviour in a live-operation fashion in order to meet the stringent latency requirements of the upcoming mobile generation [1].
 
 <img src="https://drive.google.com/uc?export=view&id=13-2EqRlQ2ZWELCDba9hSVdtHukDODifi" width="480">     
-_                                                                                      
+![A. Imran, A. Zoha, and A. Abu-Dayya, “Challenges in 5G: how to empower
+SON with big data for enabling 5G,”
+IEEE Network
+, vol. 28, no. 6, pp. 27 – 33,
+2014. DOI: 10.1109/MNET.2014.6963801.]()                                                                                    
                                                        _Figure 1.2 Dimensions of projected capacity growth in 5G_ [1]
 
 
