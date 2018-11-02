@@ -19,7 +19,7 @@ Current SONs for 4G, 3G and even 2G networks usually follow the methodology illu
 SON with big data for enabling 5G,”
 IEEE Network
 , vol. 28, no. 6, pp. 27 – 33,
-2014. DOI: 10.1109/MNET.2014.6963801.](https://drive.google.com/uc?export=view&id=1bHp29TXA6ctGwaIHV9qlciWP68rro_8K)                                                                                    
+2014. DOI: 10.1109/MNET.2014.6963801.](https://drive.google.com/uc?export=view&id=1-w4W6EhVtbOXWdHCHsJBeHm2z1nMVMuS)                                                                                    
                                                        _Figure 1.2 Dimensions of projected capacity growth in 5G_ [1]
 
 
