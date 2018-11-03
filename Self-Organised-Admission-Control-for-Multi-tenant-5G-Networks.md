@@ -134,3 +134,19 @@ Figure 4.8 illustrates how the best consequent for the 14-th rule is selected. I
 
 ![q-values evolution for rule 41](https://drive.google.com/uc?export=view&id=1rSHfTXdLjPMJ1N05FyesNMpgY5ggolC1)                                                            
                                                                         _Figure 4.10: q-values evolution for rule 41_
+
+Once the fuzzy inference rule base acquired by the proposed algorithm is built, the network performance can be evaluated. In this particular case, the blocking probability of each tenant and each cell is selected as a network performance measurement. Additionally, the results given by the proposed fuzzy Q-learning algorithm are compared with the reference case in which ∆(s, n) is fixed to 0 (denoted as ’NoDelta’ case).
+
+Figure 4.11 shows the blocking probability per cell and tenant in the exploitation/exploration phase. It is observed that substantial improvements are achieved by Fuzzy Q-learning approach with respect to the fixed configuration (’NoDelta’), especially in the T1 domain. Furthermore, Figure 4.12 illustrates the differences between fully exploiting the system (fixed ε = 0) and using a exploitation/exploration trade-off (initial ε = 0.9, with a decreasing rate of 1/650 per epoch). As expected, the network performance is slightly better when exploration is not taken into account. Nevertheless, this work considers any potential action which could yield higher rewards in the future, hence the second approach applies.
+
+![q-values evolution for rule 41](https://drive.google.com/uc?export=view&id=1Dt6SiCxwtcpBtr2DY4PwT5b2WPhPmmCs)                                                            
+                                                                        _Figure 4.11: Blocking probability per cell and tenant in the exploitation/exploration phase (initial greed factor ε = 0.9)_
+
+![q-values evolution for rule 41](https://drive.google.com/uc?export=view&id=1pSEZfNKPqA2SufToIeoBAM7DsIRBrWpE)                                                            
+                                                                        _Figure 4.12: Blocking probability per cell in the exploitation (fixed greed factor ε = 0) and exploitation/exploration phase (initial greed factor ε = 0.9)_
+
+Finally, the exact values of the simulation, for the cell 1 and cell 2, are shown in the next tables.
+
+<img src="https://github.com/favicon.ico" width="48">
+
+<img src="https://github.com/favicon.ico" width="48">
