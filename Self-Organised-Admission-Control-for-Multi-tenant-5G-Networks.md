@@ -110,3 +110,12 @@ Finally, the q-values can be updated by an ordinary gradient descent method:
 where _η_ is the learning rate, whose value is set to 0.5, meaning that older information is considered as important as newly one.
 
 The aforementioned process is repeated from the action selection until the convergence is achieved.
+
+The table below summarizes the main configuration and optimization parameters used in the proposed simulation scenario. As a reminder, the number of states corresponds to the total number of rules, and the actions (∆C(s, n) = a + ∆C(s, n)) available for each rule are chosen to be as follows: one increment (+0.05), its homologous decrement (-0.05), and the no-change action (0).
+
+<img src="https://github.com/favicon.ico" width="48">
+
+As observed in Figure 4.7, the exploration actions can be noticed as some of the reinforcement signals do not yield even near the maximum reward. Therefore, it is ensured that the whole state-action space is completely (or almost) checked.
+
+![Simulated reinforcement signal after 500 epochs](https://drive.google.com/uc?export=view&id=1fRHEZTUhWiv0WfP8Hh46qy7GYCRRF-fC)                                                            
+                                                                        _Figure 4.7: Simulated reinforcement signal after 500 epochs_
