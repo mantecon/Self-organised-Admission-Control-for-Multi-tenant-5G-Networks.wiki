@@ -119,3 +119,18 @@ As observed in Figure 4.7, the exploration actions can be noticed as some of the
 
 ![Simulated reinforcement signal after 500 epochs](https://drive.google.com/uc?export=view&id=1fRHEZTUhWiv0WfP8Hh46qy7GYCRRF-fC)                                                            
                                                                         _Figure 4.7: Simulated reinforcement signal after 500 epochs_
+
+The best consequent for each rule is determined by the highest action q-value. The table below shows three particular rules with three different actions.
+
+<img src="https://github.com/favicon.ico" width="48">
+
+Figure 4.8 illustrates how the best consequent for the 14-th rule is selected. It can be observed that the highest q-value across the whole optimization process corresponds to the no-change action (i.e. 0), meaning that, in the mid-long term, the mentioned action will yield higher rewards. Regarding rules 32 (Figure 4.9) and 41 (Figure 4.10), the best actions to execute are the increase of ∆C(1, 1) by 0.05 and vice versa, respectively.
+
+![q-values evolution for rule 14](https://drive.google.com/uc?export=view&id=1fRHEZTUhWiv0WfP8Hh46qy7GYCRRF-fC)                                                            
+                                                                        _Figure 4.8: q-values evolution for rule 14_
+
+![q-values evolution for rule 32](https://drive.google.com/uc?export=view&id=1fRHEZTUhWiv0WfP8Hh46qy7GYCRRF-fC)                                                            
+                                                                        _Figure 4.9: q-values evolution for rule 32_
+
+![q-values evolution for rule 41](https://drive.google.com/uc?export=view&id=1fRHEZTUhWiv0WfP8Hh46qy7GYCRRF-fC)                                                            
+                                                                        _Figure 4.10: q-values evolution for rule 41_
