@@ -29,3 +29,20 @@ The next step would be to retrieve the optimal value of ∆C(s,n) given a certai
                                                                         _Figure 4.3: ∆C(s,n) as a function of T1 offered load (Mb/s) in both cells_
 
 ### Unsupervised learning (Fuzzy Q-learning)
+
+In order to achieve self-optimization, each distributed agent must know what parameter tuning action should be performed in accordance to the current operation state. In the following lines, a brief review regarding the basics of fuzzy Q-learning is presented.
+
+Shortly, Q-learning is a RL technique whose objective is to maximize a cumulative reward by taking actions in an environment. Q-learning builds up incrementally a Q-function, denoted as Q(s, a), by estimating the discounted future rewards for taking actions a from given states s. A fuzzy version of Q-learning is considered in this work in order to inherit the benefits of fuzzy theory. Basically, fuzzy Q-learning allows to discretize the state and action spaces in order to avoid dealing with continuous and thus complex spaces.
+
+The architecture of the self-optimization procedure is shown in Figure 4.4, which is clearly distributed. Besides the optimiser Q-Learning block, which updates the Q-function accordingly to the reward obtained, the fuzzy logic controller manages the set of environment states as its inputs (i.e. offered traffic loads and ∆C(s, 1)) and the set of actions as its outputs (i.e. increment of ∆C(s, 1)). Initially, it was planned to self-optimize both ∆C(s, 1), leaving ∆C(s, 2) to be optimized through supervised learning. Nevertheless, as the optimization time was incredibly high, it was decided to leave ∆C(1, 1) as the only variable to be self-optimized.
+
+![Architecture of the proposed self-optimization procedure](https://drive.google.com/uc?export=view&id=1_GJK7g_YfuMBa9EJZ0SyROGFejUCBKMi)                                                            
+                                                                        _Figure 4.4: Architecture of the proposed self-optimization procedure_
+
+Next, the fuzzy Q-learning algorithm is presented with all its details.
+
+First of all, let’s define the concept of q-value. For each rule of the FIS, a[i, j] is defined as j-th action of rule i and q[i, j] as its associated quality value (q-value). Therefore, the higher value of q[i, j], the higher the trust for the corresponding tuning action selected.
+
+To initialize the q-values in the algorithm, the following straightforward criteria is used:
+
+<img src="https://github.com/favicon.ico" width="48">
