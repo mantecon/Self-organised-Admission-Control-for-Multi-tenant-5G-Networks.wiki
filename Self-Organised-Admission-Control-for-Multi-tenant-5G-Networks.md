@@ -41,8 +41,22 @@ The architecture of the self-optimization procedure is shown in Figure 4.4, whic
 
 Next, the fuzzy Q-learning algorithm is presented with all its details.
 
-First of all, let’s define the concept of q-value. For each rule of the FIS, a[i, j] is defined as j-th action of rule i and q[i, j] as its associated quality value (q-value). Therefore, the higher value of q[i, j], the higher the trust for the corresponding tuning action selected.
+First of all, let’s define the concept of q-value. For each rule of the FIS, _a[i, j]_ is defined as _j_-th action of rule _i_ and _q[i, j]_ as its associated quality value (q-value). Therefore, the higher value of _q[i, j]_, the higher the trust for the corresponding tuning action selected.
 
 To initialize the q-values in the algorithm, the following straightforward criteria is used:
 
 <img src="https://github.com/favicon.ico" width="48">
+
+where _q[i, j]_ is the associated q-value to the rule _i_ and action _j_. _N_ is the total number of rules and _A_ is the number of available actions per rule.
+
+Now, for each activated rule (i.e. those with some non-zero degree of truth), an action is selected following an exploration/exploitation policy (e.g. ε-greed method). The agent should select the actions which produced highest rewards in the past. Nevertheless, the agent learns such action’s performances by trying the actions that have not been selected before. Then, besides exploitation phase, an exploration policy should be considered in order to track the unexplored actions that yield maximum long term reward. In particular, the ε-greed method is defined as follows:
+
+<img src="https://github.com/favicon.ico" width="48">
+
+where _a_i_ is the specific action for the rule _i_ and _ε_ is the learning rate of the exploration/exploitation policy. Usually, _ε_ is not fixed along the optimization process. Instead, it progressively diminishes down to values close to zero, meaning that the exploration of potential actions decreases as well.
+
+Then, the global action to be executed is determined by:
+
+<img src="https://github.com/favicon.ico" width="48">
+
+where _a_ is the parameter tuning action and _α_i(s(t))_ is the activation function for the rule _i_. In other words, _α_i(s(t))_ represents the degree of truth of an input state _s(t)_ in the _t_-th iteration:
