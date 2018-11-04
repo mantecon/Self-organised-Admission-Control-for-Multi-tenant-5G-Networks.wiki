@@ -51,21 +51,24 @@ where _q[i, j]_ is the associated q-value to the rule _i_ and action _j_. _N_ is
 
 Now, for each activated rule (i.e. those with some non-zero degree of truth), an action is selected following an exploration/exploitation policy (e.g. ε-greed method). The agent should select the actions which produced highest rewards in the past. Nevertheless, the agent learns such action’s performances by trying the actions that have not been selected before. Then, besides exploitation phase, an exploration policy should be considered in order to track the unexplored actions that yield maximum long term reward. In particular, the ε-greed method is defined as follows:
 
-<img src="https://drive.google.com/uc?export=view&id=1VFO8ABdV7zm340P7cGS161G-cPG9sODs" width="360">
+
 
 where _a_i_ is the specific action for the rule _i_ and _ε_ is the learning rate of the exploration/exploitation policy. Usually, _ε_ is not fixed along the optimization process. Instead, it progressively diminishes down to values close to zero, meaning that the exploration of potential actions decreases as well.
 
 Then, the global action to be executed is determined by:
 
-<img src="https://drive.google.com/uc?export=view&id=1KXUw70ggayThK0EzoMZ2r2Hi8iq8dFmp" width="360">
+<img src="https://drive.google.com/uc?export=view&id=1VFO8ABdV7zm340P7cGS161G-cPG9sODs" width="360">
+
 
 where _a_ is the parameter tuning action and _α_i(s(t))_ is the activation function for the rule _i_. In other words, _α_i(s(t))_ represents the degree of truth of an input state _s(t)_ in the _t_-th iteration:
 
-<img src="https://drive.google.com/uc?export=view&id=1Q3O3jVmgDj6TK0ctEi_7XWQ9mYd8ufrg" width="360">
+<img src="https://drive.google.com/uc?export=view&id=1KXUw70ggayThK0EzoMZ2r2Hi8iq8dFmp" width="360">
+
 
 where _M_ is the number of FIS inputs and _µ_ij (x_j(t))_ is the membership function value for the _j_-th input and the _i_-th rule. For instance, considering the first rule where the four inputs are labelled as low (L), the activation function is given by:
 
-<img src="https://drive.google.com/uc?export=view&id=10NLV3vK8dLHAsg8APKP2YxYMbERboSFY" width="360">
+<img src="https://drive.google.com/uc?export=view&id=1Q3O3jVmgDj6TK0ctEi_7XWQ9mYd8ufrg" width="360">
+
 
 The shapes of the membership functions are illustrated in Figure 4.5. For the offered traffic loads of both tenants, three gaussian membership functions are selected, labelled as Low (L), Medium (M) and High (H), respectively. For the ∆C(s, 1), two edged trapezoidal and one triangular membership functions are used. Note that there are multiple options when choosing an appropriate shape of membership functions.
 
@@ -74,7 +77,8 @@ The shapes of the membership functions are illustrated in Figure 4.5. For the of
 
 The Q-function can be then calculated from the activation functions and the q-values of the different rules:
 
-<img src="https://drive.google.com/uc?export=view&id=1JQ-RWsFGDujRRmQ-PA6QlBK0A2JvwDjb" width="360">
+<img src="https://drive.google.com/uc?export=view&id=10NLV3vK8dLHAsg8APKP2YxYMbERboSFY" width="360">
+
 
 where _Q(s(t), a(t))_ is the value of the Q-function for the state _s_ and action _a_.
 
@@ -82,11 +86,13 @@ The next step involves leaving the system to evolve to the next state _s(t + 1)_
 
 At this point, the reinforcement signal _r(t + 1)_ is observed. In this work, the following reinforcement signal is considered:
 
-<img src="https://drive.google.com/uc?export=view&id=19pPDZShlIH7bLeJ-nlmUc-vOAR1MbTOI" width="360">
+<img src="https://drive.google.com/uc?export=view&id=1JQ-RWsFGDujRRmQ-PA6QlBK0A2JvwDjb" width="360">
+
 
 where _r(t)_ is the overall reinforcement signal itself, _r1(t)_ and _r2(t)_ are the reinforcement signal contributions of both tenants along the two cells, and _k1_ is a constant parameter. Specifically, _r_i(t)_ signals are computed as follows:
 
-<img src="https://drive.google.com/uc?export=view&id=1dDmgVe7mBQulknalW3DaODQBjzb9AGa2" width="360">
+<img src="https://drive.google.com/uc?export=view&id=19pPDZShlIH7bLeJ-nlmUc-vOAR1MbTOI" width="360">
+
 
 where _k2_ and _k3_ are constant parameters and _Pblock(Ti)_ is the blocking probability of the _Ti_ tenant in the whole scenario. The parameters used to compute out the reinforcement signal can be found in the following table. Furthermore, an illustration of the reinforcement signal is shown in Figure 4.6. It can be observed that when the blocking probability of both tenants are zero, the reinforcement or reward obtained is maximum (i.e. equal to 1).
 
@@ -95,16 +101,19 @@ where _k2_ and _k3_ are constant parameters and _Pblock(Ti)_ is the blocking pro
 
 Once the reinforcement signal of the next state _r(t + 1)_ has been observed, the value of the new state denoted by _Vt(s(t + 1))_ can be computed as:
 
-<img src="https://drive.google.com/uc?export=view&id=1EYzIifAOX5WcSk7FnMAdTRSgsIq7meJK" width="360">
+<img src="https://drive.google.com/uc?export=view&id=1dDmgVe7mBQulknalW3DaODQBjzb9AGa2" width="360">
+
 
 The error signal between consecutive Q-functions will be useful to update the q-values. It is given by:
 
-<img src="https://drive.google.com/uc?export=view&id=1zpFiOr4fnSxB9zeIrhUquYXO3VeTglWF" width="360">
+<img src="https://drive.google.com/uc?export=view&id=1EYzIifAOX5WcSk7FnMAdTRSgsIq7meJK" width="360">
+
 
 where _∆Q_ is the error signal, _r(t + 1)_ is the reinforcement signal, _γ_ is the discount factor and _Q(s(t), a(t))_ is the Q-function of the previous state. _γ_ is set to 0.7, thus considering more importantly long term rewards.
 
 Finally, the q-values can be updated by an ordinary gradient descent method:
 
+<img src="https://drive.google.com/uc?export=view&id=1zpFiOr4fnSxB9zeIrhUquYXO3VeTglWF" width="360">
 <img src="https://drive.google.com/uc?export=view&id=19wMnxdG4UAvTLPlB-lw5_ixmplmkXUPO" width="360">
 
 where _η_ is the learning rate, whose value is set to 0.5, meaning that older information is considered as important as newly one.
