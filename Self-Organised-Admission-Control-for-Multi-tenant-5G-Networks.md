@@ -45,7 +45,7 @@ First of all, let’s define the concept of q-value. For each rule of the FIS, _
 
 To initialize the q-values in the algorithm, the following straightforward criteria is used:
 
-<img src="https://drive.google.com/open?id=1IDj11WxLi4S17sH6i4e8muIqUr5dgHy9" width="48">
+<img src="https://drive.google.com/uc?export=view&id=1IDj11WxLi4S17sH6i4e8muIqUr5dgHy9" width="48">
 
 where _q[i, j]_ is the associated q-value to the rule _i_ and action _j_. _N_ is the total number of rules and _A_ is the number of available actions per rule.
 
