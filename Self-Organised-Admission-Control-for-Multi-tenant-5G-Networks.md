@@ -51,7 +51,7 @@ where _q[i, j]_ is the associated q-value to the rule _i_ and action _j_. _N_ is
 
 Now, for each activated rule (i.e. those with some non-zero degree of truth), an action is selected following an exploration/exploitation policy (e.g. ε-greed method). The agent should select the actions which produced highest rewards in the past. Nevertheless, the agent learns such action’s performances by trying the actions that have not been selected before. Then, besides exploitation phase, an exploration policy should be considered in order to track the unexplored actions that yield maximum long term reward. In particular, the ε-greed method is defined as follows:
 
-
+<img src="https://drive.google.com/uc?export=view&id=1sAaCALn3-7fE0Xr7-MzSMAFMSvftHmbR" width="360">
 
 where _a_i_ is the specific action for the rule _i_ and _ε_ is the learning rate of the exploration/exploitation policy. Usually, _ε_ is not fixed along the optimization process. Instead, it progressively diminishes down to values close to zero, meaning that the exploration of potential actions decreases as well.
 
