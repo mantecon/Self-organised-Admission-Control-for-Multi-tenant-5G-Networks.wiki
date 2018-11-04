@@ -157,4 +157,4 @@ Figure 4.11 shows the blocking probability per cell and tenant in the exploitati
 
 Finally, the exact values of the simulation, for the cell 1 and cell 2, are shown in the next tables.
 
-<img src="https://drive.google.com/uc?export=view&id=id=1EzgB3D6uYsZl-VOCZ4S83Fx-c_WrueE_" width="360">
+<img src="https://drive.google.com/uc?export=view&id=1EzgB3D6uYsZl-VOCZ4S83Fx-c_WrueE_" width="360">
