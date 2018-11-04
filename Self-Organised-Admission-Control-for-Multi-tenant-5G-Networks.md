@@ -57,12 +57,12 @@ where _a_i_ is the specific action for the rule _i_ and _ε_ is the learning rat
 
 Then, the global action to be executed is determined by:
 
-<img src="https://drive.google.com/uc?export=view&id=1VFO8ABdV7zm340P7cGS161G-cPG9sODs" width="360">
+<img src="https://drive.google.com/uc?export=view&id=1VFO8ABdV7zm340P7cGS161G-cPG9sODs" width="300">
 
 
 where _a_ is the parameter tuning action and _α_i(s(t))_ is the activation function for the rule _i_. In other words, _α_i(s(t))_ represents the degree of truth of an input state _s(t)_ in the _t_-th iteration:
 
-<img src="https://drive.google.com/uc?export=view&id=1KXUw70ggayThK0EzoMZ2r2Hi8iq8dFmp" width="360">
+<img src="https://drive.google.com/uc?export=view&id=1KXUw70ggayThK0EzoMZ2r2Hi8iq8dFmp" width="300">
 
 
 where _M_ is the number of FIS inputs and _µ_ij (x_j(t))_ is the membership function value for the _j_-th input and the _i_-th rule. For instance, considering the first rule where the four inputs are labelled as low (L), the activation function is given by:
@@ -96,7 +96,7 @@ where _r(t)_ is the overall reinforcement signal itself, _r1(t)_ and _r2(t)_ are
 
 where _k2_ and _k3_ are constant parameters and _Pblock(Ti)_ is the blocking probability of the _Ti_ tenant in the whole scenario. The parameters used to compute out the reinforcement signal can be found in the following table. Furthermore, an illustration of the reinforcement signal is shown in Figure 4.6. It can be observed that when the blocking probability of both tenants are zero, the reinforcement or reward obtained is maximum (i.e. equal to 1).
 
-<img src="https://drive.google.com/uc?export=view&id=1dDmgVe7mBQulknalW3DaODQBjzb9AGa2" width="260">
+<img src="https://drive.google.com/uc?export=view&id=1dDmgVe7mBQulknalW3DaODQBjzb9AGa2" width="220">
 
 ![Reinforcement signal](https://drive.google.com/uc?export=view&id=1TBQ6oP4_Wvw2QeAFn7mAwzm7IVccFc0v)                                                            
                                                                         _Figure 4.6: Reinforcement signal_
@@ -122,7 +122,7 @@ The aforementioned process is repeated from the action selection until the conve
 
 The tables below summarizes the main configuration and optimization parameters used in the proposed simulation scenario. As a reminder, the number of states corresponds to the total number of rules, and the actions (∆C(s, n) = a + ∆C(s, n)) available for each rule are chosen to be as follows: one increment (+0.05), its homologous decrement (-0.05), and the no-change action (0).
 
-<img src="https://drive.google.com/uc?export=view&id=14YMxPUdqMDssVYPDuGfBamHbJOxv-Gum" width="420">
+<img src="https://drive.google.com/uc?export=view&id=14YMxPUdqMDssVYPDuGfBamHbJOxv-Gum" width="470">
 <img src="https://drive.google.com/uc?export=view&id=1UhMLe-rVRWjCFQp2w1YShY6mc01p37gN" width="360">
 
 As observed in Figure 4.7, the exploration actions can be noticed as some of the reinforcement signals do not yield even near the maximum reward. Therefore, it is ensured that the whole state-action space is completely (or almost) checked.
@@ -132,7 +132,7 @@ As observed in Figure 4.7, the exploration actions can be noticed as some of the
 
 The best consequent for each rule is determined by the highest action q-value. The table below shows three particular rules with three different actions.
 
-<img src="https://drive.google.com/uc?export=view&id=1hCHRRA6bnRv_gNMmLo2Rd0NKYFzTrG7k" width="420">
+<img src="https://drive.google.com/uc?export=view&id=1hCHRRA6bnRv_gNMmLo2Rd0NKYFzTrG7k" width="520">
 
 Figure 4.8 illustrates how the best consequent for the 14-th rule is selected. It can be observed that the highest q-value across the whole optimization process corresponds to the no-change action (i.e. 0), meaning that, in the mid-long term, the mentioned action will yield higher rewards. Regarding rules 32 (Figure 4.9) and 41 (Figure 4.10), the best actions to execute are the increase of ∆C(1, 1) by 0.05 and vice versa, respectively.
 
@@ -157,4 +157,4 @@ Figure 4.11 shows the blocking probability per cell and tenant in the exploitati
 
 Finally, the exact values of the simulation, for the cell 1 and cell 2, are shown in the next tables.
 
-<img src="https://drive.google.com/uc?export=view&id=1EzgB3D6uYsZl-VOCZ4S83Fx-c_WrueE_" width="360">
+<img src="https://drive.google.com/uc?export=view&id=1EzgB3D6uYsZl-VOCZ4S83Fx-c_WrueE_" width="560">
