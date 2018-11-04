@@ -51,7 +51,7 @@ where _q[i, j]_ is the associated q-value to the rule _i_ and action _j_. _N_ is
 
 Now, for each activated rule (i.e. those with some non-zero degree of truth), an action is selected following an exploration/exploitation policy (e.g. ε-greed method). The agent should select the actions which produced highest rewards in the past. Nevertheless, the agent learns such action’s performances by trying the actions that have not been selected before. Then, besides exploitation phase, an exploration policy should be considered in order to track the unexplored actions that yield maximum long term reward. In particular, the ε-greed method is defined as follows:
 
-<img src="https://drive.google.com/uc?export=view&id=1sAaCALn3-7fE0Xr7-MzSMAFMSvftHmbR" width="360">
+<img src="https://drive.google.com/uc?export=view&id=1sAaCALn3-7fE0Xr7-MzSMAFMSvftHmbR" width="420">
 
 where _a_i_ is the specific action for the rule _i_ and _ε_ is the learning rate of the exploration/exploitation policy. Usually, _ε_ is not fixed along the optimization process. Instead, it progressively diminishes down to values close to zero, meaning that the exploration of potential actions decreases as well.
 
@@ -67,7 +67,7 @@ where _a_ is the parameter tuning action and _α_i(s(t))_ is the activation func
 
 where _M_ is the number of FIS inputs and _µ_ij (x_j(t))_ is the membership function value for the _j_-th input and the _i_-th rule. For instance, considering the first rule where the four inputs are labelled as low (L), the activation function is given by:
 
-<img src="https://drive.google.com/uc?export=view&id=1Q3O3jVmgDj6TK0ctEi_7XWQ9mYd8ufrg" width="360">
+<img src="https://drive.google.com/uc?export=view&id=1Q3O3jVmgDj6TK0ctEi_7XWQ9mYd8ufrg" width="500">
 
 
 The shapes of the membership functions are illustrated in Figure 4.5. For the offered traffic loads of both tenants, three gaussian membership functions are selected, labelled as Low (L), Medium (M) and High (H), respectively. For the ∆C(s, 1), two edged trapezoidal and one triangular membership functions are used. Note that there are multiple options when choosing an appropriate shape of membership functions.
@@ -96,17 +96,18 @@ where _r(t)_ is the overall reinforcement signal itself, _r1(t)_ and _r2(t)_ are
 
 where _k2_ and _k3_ are constant parameters and _Pblock(Ti)_ is the blocking probability of the _Ti_ tenant in the whole scenario. The parameters used to compute out the reinforcement signal can be found in the following table. Furthermore, an illustration of the reinforcement signal is shown in Figure 4.6. It can be observed that when the blocking probability of both tenants are zero, the reinforcement or reward obtained is maximum (i.e. equal to 1).
 
+<img src="https://drive.google.com/uc?export=view&id=1dDmgVe7mBQulknalW3DaODQBjzb9AGa2" width="360">
+
 ![Reinforcement signal](https://drive.google.com/uc?export=view&id=1TBQ6oP4_Wvw2QeAFn7mAwzm7IVccFc0v)                                                            
                                                                         _Figure 4.6: Reinforcement signal_
 
 Once the reinforcement signal of the next state _r(t + 1)_ has been observed, the value of the new state denoted by _Vt(s(t + 1))_ can be computed as:
 
-<img src="https://drive.google.com/uc?export=view&id=1dDmgVe7mBQulknalW3DaODQBjzb9AGa2" width="360">
 
+<img src="https://drive.google.com/uc?export=view&id=1EYzIifAOX5WcSk7FnMAdTRSgsIq7meJK" width="360">
 
 The error signal between consecutive Q-functions will be useful to update the q-values. It is given by:
 
-<img src="https://drive.google.com/uc?export=view&id=1EYzIifAOX5WcSk7FnMAdTRSgsIq7meJK" width="360">
 
 
 where _∆Q_ is the error signal, _r(t + 1)_ is the reinforcement signal, _γ_ is the discount factor and _Q(s(t), a(t))_ is the Q-function of the previous state. _γ_ is set to 0.7, thus considering more importantly long term rewards.
